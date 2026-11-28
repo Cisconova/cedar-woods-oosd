@@ -1,0 +1,11 @@
+*.class
+bin/
+out/
+target/
+build/
+.gradle/
+.vscode/
+Thumbs.db
+desktop.ini
+.env*.zip
+OOSD assessment.txt

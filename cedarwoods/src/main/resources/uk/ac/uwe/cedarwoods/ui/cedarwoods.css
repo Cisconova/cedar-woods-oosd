@@ -1,0 +1,69 @@
+/* Cedar Woods - forest greens with warm wood accents */
+.app-root {
+    -fx-background-color: #f4f1ea;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-font-size: 13px;
+}
+.header {
+    -fx-background-color: linear-gradient(to right, #1f3d2b, #2f5d3f);
+}
+.app-title { -fx-text-fill: #f4f1ea; -fx-font-size: 24px; -fx-font-weight: bold; }
+.app-subtitle { -fx-text-fill: #c9d8c5; -fx-font-size: 13px; }
+
+.area-card {
+    -fx-background-color: rgba(255,255,255,0.10);
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(255,255,255,0.18);
+    -fx-border-radius: 8;
+    -fx-cursor: hand;
+}
+.area-card .label { -fx-text-fill: #e7efe4; -fx-font-size: 11.5px; }
+.area-card .card-title { -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: white; }
+.area-card .card-type { -fx-text-fill: #d9b98c; }
+.area-card.selected {
+    -fx-background-color: #f4f1ea;
+    -fx-border-color: #d9b98c;
+}
+.area-card.selected .label { -fx-text-fill: #1f3d2b; }
+.area-card.selected .card-type { -fx-text-fill: #8a5a2b; }
+
+.section-title { -fx-font-size: 17px; -fx-font-weight: bold; -fx-text-fill: #1f3d2b; }
+.area-description { -fx-text-fill: #4b5a4e; -fx-font-style: italic; }
+
+.panel {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0, 0, 2);
+}
+.text-field.read-only, .text-area {
+    -fx-background-color: #eef2ec;
+}
+.booking-summary { -fx-text-fill: #8a5a2b; -fx-font-weight: bold; }
+
+.table-view { -fx-background-radius: 8; }
+.table-view .column-header .label { -fx-font-weight: bold; -fx-text-fill: #1f3d2b; }
+.table-row-cell:selected { -fx-background-color: #2f5d3f; }
+.table-row-cell:selected .table-cell { -fx-text-fill: white; }
+
+.badge-good { -fx-text-fill: #23784a; -fx-font-weight: bold; }
+.badge-bad { -fx-text-fill: #a33a2b; -fx-font-weight: bold; }
+.badge-dirty { -fx-text-fill: #b46a12; -fx-font-weight: bold; }
+.badge-maintenance { -fx-text-fill: #6b4fa0; -fx-font-weight: bold; }
+
+.button.primary {
+    -fx-background-color: #2f5d3f; -fx-text-fill: white; -fx-font-weight: bold;
+    -fx-background-radius: 6; -fx-padding: 7 22;
+}
+.button.primary:hover { -fx-background-color: #23472f; }
+.button.secondary {
+    -fx-background-color: #d9b98c; -fx-text-fill: #3b2a14; -fx-font-weight: bold;
+    -fx-background-radius: 6; -fx-padding: 7 22;
+}
+.button.secondary:hover { -fx-background-color: #c9a574; }
+
+.status-bar {
+    -fx-background-color: #e4ddcd;
+    -fx-padding: 6 20;
+    -fx-text-fill: #3b3b3b;
+}
